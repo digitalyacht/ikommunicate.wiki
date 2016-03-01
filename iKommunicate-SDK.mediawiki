@@ -318,8 +318,7 @@ iKommunicate provides two methods of accessing Signal K data; HTTP restAPI and w
 
 RestAPIs are simply HTTP commands to retrieve data from web servers. URLs are used to access specific Signal K data within the schema. Imagine the Signal K schema as a tree with branches containing different groups of data. Once you know the IP address of iKommunicate via the discovery services, you can find out what versions of Signal K iKommunicate supports and the URL “endpoints” for accessing the Signal K data by making an http request to [http://ikommunicate.local/signalk http://ikommunicate.local/signalk] to which iKommunicate will respond with…
 
-<span style="background:#d3d3d3"><nowiki>
-
+ <nowiki>
 / 20160223133234
 // http://192.168.0.33/signalk
 {
@@ -332,9 +331,7 @@ RestAPIs are simply HTTP commands to retrieve data from web servers. URLs are us
       "signalk-ws": "ws://192.168.0.33/signalk/v1/stream"
     }
   }
-}
-
-</nowiki></span>  
+</nowiki>
 
 As you can see from the returned results, iKommunicate supports Version 1.0.0 of the Signal K specification and the root of the Signal K schema can be found at '''[http://192.168.0.33/signalk/v1/api/ http://192.168.0.33/signalk/v1/api/''']''' '''
 
