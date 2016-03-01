@@ -200,28 +200,22 @@ It supports two network Discovery services; Windows SDDP and mDNS (commonly know
 
 If you double click the “iKommunicate” Device it will open your browser and take you straight to the iKommunicate “Landing” Web Page or if you right click on iKommunicate and select “Properties” it will display the right hand image shown above with all of the iKommunicate information.
 
-[[https://github.com/digitalyacht/ikommunicate/blob/master/iKommunicate_SDK_V1-0_images/image003.png]]
+<center>[[https://github.com/digitalyacht/ikommunicate/blob/master/iKommunicate_SDK_V1-0_images/image003.png]]</center>
 
 If you are using LINUX, open a terminal and use the Avahi tool to browse for network devices. The command is '''''avahi-browse –a''''' or if you want to see all of the information '''''avahi-browse –a –r''''' to resolve all of the discovered data.
 
 <center>[[https://github.com/digitalyacht/ikommunicate/blob/master/iKommunicate_SDK_V1-0_images/image004.png]]</center>
 
-
-
 For iOS, we recommend a free App called “[https://itunes.apple.com/gb/app/discovery-bonjour-browser/id305441017?mt=8 Discover]” and for Android the best one is “[https://play.google.com/store/apps/details?id=com.grokkt.android.bonjour&hl=en_GB Bonjour Browser]” which is also available for [http://hobbyistsoftware.com/Downloads/BonjourBrowser/BonjourBrowserSetup.exe Windows] and [http://www.tildesoft.com/files/BonjourBrowser.dmg Mac]. 
 
 Using Bonjour/mDNS to discover and automatically connect to iKommunicate provides an excellent customer user experience, which we definitely recommend implementing. For developers, Apple have produced some really good reference material on Bonjour device discovery at…
 
-
-
 '''[https://developer.apple.com/bonjour/ https://developer.apple.com/bonjour/''']''' '''
-
 
 
 ==Data Connections==
 
 Once you know the IP address of iKommunicate, you have the option of creating the following data connections;
-
 
 
 # Making HTTP restAPI calls to the Signal K schema
@@ -232,24 +226,16 @@ Once you know the IP address of iKommunicate, you have the option of creating th
 # NMEA0183 data connection via UDP on (Port 2000) 
 
 
-
 The NMEA0183 connections 5) and 6) need to be turned ON first in the Admin Web Pages.
 
 
-
 =iKommunicate Operation=
-
-
 
 Assuming that your iKommunicate unit is installed and powered up (refer to Quick Start Guide for installation information) let us start by checking the iKommunicate administrative web interface. Open a browser on any device that is on the same network as iKommunicate and type [http://ikommunicate.local/ http://ikommunicate.local] in to the address bar. 
 
 This should work on must networks and browsers, but if you have a problem type in the IP address of the iKommunicate or use one of the Discovery tools.You should now see the iKommunicate home page….
 
-
-
-[[image:iK Landing Page.png|650x370px]]
-
-
+[[https://github.com/digitalyacht/ikommunicate/blob/master/iKommunicate_SDK_V1-0_images/image005.png]]
 
 There are three buttons on the landing page;
 
@@ -259,19 +245,11 @@ There are three buttons on the landing page;
 
 Click on the Admin Page button and you will be asked to log in – the default password is “admin”.
 
-
-
-[[image:ik Admin Login.png|650x291px]]
-
-
+[[https://github.com/digitalyacht/ikommunicate/blob/master/iKommunicate_SDK_V1-0_images/image006.png]]
 
 Once you are logged in you will see the '''''Information''''' tab, which provides some key info about your iKommunicate unit.
 
-
-
-[[image:ik Information Web Page.png|649x350px]]
-
-
+[[https://github.com/digitalyacht/ikommunicate/blob/master/iKommunicate_SDK_V1-0_images/image007.png]]
 
 The first tab to look at is the '''''Configuration''''' tab where the iKommunicate settings can be found. Start by entering the Name and MMSI number of your vessel which will be used to identify your boat in the Signal K Schema.
 
@@ -283,31 +261,21 @@ Finally on this tab, you can turn on/off the transmission of NMEA0183 data over 
 
 Once you have made all of the changes you need, click the “Apply Changes” button at the bottom of the page and you will see a message saying that iKommunicate will reboot after 5 seconds.
 
-[[image:ik Configuration Web Page.png|650x553px]]
-
-
+[[https://github.com/digitalyacht/ikommunicate/blob/master/iKommunicate_SDK_V1-0_images/image008.png]]
 
 '''NOTE''' – ''Network operation is critical as this is the only way to communicate with iKommunicate and to provide additional information to the normal two RJ45 status LEDs, the Green Status LED also illuminates and flashes to show the network status. ''
 
 ''When iKommunicate powers up, after a few seconds it tries to join the Ethernet network and during this time the Green Status LED flashes. It usually takes &lt;10 seconds for it to power up and get a network address via DHCP.''
 
-
-
-''[[image:iK Status Flashing.jpg|320x116px]]''
+[[https://github.com/digitalyacht/ikommunicate/blob/master/iKommunicate_SDK_V1-0_images/image009.jpg]]
 
 ''''''If it does not find a DHCP server on the network, it will Self Assign itself an IP address in the <nowiki>169.254.xxx.xx</nowiki>x range and this takes approx. 20 seconds, during which time the Status LED will flash. ''
 
 ''If you have set iKommunicate to use a fixed IP address, then it immediately has an IP address and no flashing of the Green Status LED occurs.''
 
-
-
 In the '''''Administrative''''' tab, you can change the Admin password if you want to stop anyone else that might have access to the network from changing iKommunicate’s settings. Also from this tab, if the network is connected to the internet, you can check for an iKommunicate firmware update and if available download and install it.
 
-
-
-[[image:Signal K Smart Gateway Diagram.png|650x453px]]  
-
-
+[[https://github.com/digitalyacht/ikommunicate/blob/master/iKommunicate_SDK_V1-0_images/image010.png]]
 
 ==iKommunicate Internal Web App “iKompass”==
 
@@ -319,10 +287,7 @@ To run the App, click the “iKompass App” button on the iKommunicate landing 
 
 The App uses scalable vector graphics (SVG) to draw the displays and if you resize the browser window, you will see the graphics get smaller and larger.
 
-
-
-[[image:|624x349px]]
-
+[[https://github.com/digitalyacht/ikommunicate/blob/master/iKommunicate_SDK_V1-0_images/image011.png]]
 
 
 ==Hosted Apps==
@@ -331,17 +296,11 @@ Once you have got up to speed with reading Signal K data via a web app, you will
 
 By default we include the open source Signal K Instrument Panel app and this can be run by clicking on the “Hosted App” button of the iKommunicate landing page.
 
-
-
-[[image:|624x348px]]
+[[https://github.com/digitalyacht/ikommunicate/blob/master/iKommunicate_SDK_V1-0_images/image012.png]]
 
 For more information on Instrument Panel, click on the link below…
 
-
-
 [https://github.com/SignalK/instrumentpanel https://github.com/SignalK/instrumentpanel]
-
-
 
 When writing a web app to be hosted on iKommunicate, it is important that all libraries, graphics and other required files are included within the “hosted” folder on the SD Card. All links in your code should be relative, with no hard coded links outside of the “hosted” folder.
 
@@ -350,15 +309,9 @@ Once you have developed your app, rename the main landing page as <nowiki>index.
 Now when you go to the main iKommunicate landing page and click the “Hosted App” button your web app should be displayed and not the default Instrument Panel app.
 
 
-
 =Accessing Signal K on iKommunicate=
 
-
-
-
-
 iKommunicate provides two methods of accessing Signal K data; HTTP restAPI and websocket Delta Messages. Both services are on Port 80 the default for http traffic. 
-
 
 
 ==Signal K restAPIs==
@@ -366,176 +319,97 @@ iKommunicate provides two methods of accessing Signal K data; HTTP restAPI and w
 RestAPIs are simply HTTP commands to retrieve data from web servers. URLs are used to access specific Signal K data within the schema. Imagine the Signal K schema as a tree with branches containing different groups of data. Once you know the IP address of iKommunicate via the discovery services, you can find out what versions of Signal K iKommunicate supports and the URL “endpoints” for accessing the Signal K data by making an http request to [http://ikommunicate.local/signalk http://ikommunicate.local/signalk] to which iKommunicate will respond with…
 
 
-
-'''/ 20160223133234'''
-
-'''// http://192.168.0.33/signalk'''
-
-'''{'''
-
-'''  "endpoints": '''
-
-'''  {'''
-
-'''    "v1": '''
-
-'''    {'''
-
-'''      "version": "1.0.0",'''
-
-'''      "signalk-http": "http://192.168.0.33/signalk/v1/api/",'''
-
-'''      "signalk-ws": "ws://192.168.0.33/signalk/v1/stream"'''
-
-'''    }'''
-
-'''  }'''
-
-'''}'''
-
+/ 20160223133234
+// http://192.168.0.33/signalk
+{
+  "endpoints": 
+  {
+    "v1": 
+    {
+      "version": "1.0.0",
+      "signalk-http": "http://192.168.0.33/signalk/v1/api/",
+      "signalk-ws": "ws://192.168.0.33/signalk/v1/stream"
+    }
+  }
+}
   
 
 As you can see from the returned results, iKommunicate supports Version 1.0.0 of the Signal K specification and the root of the Signal K schema can be found at '''[http://192.168.0.33/signalk/v1/api/ http://192.168.0.33/signalk/v1/api/''']''' '''
 
-
-
 Knowing the root or “endpoint” of where the Signal K data is stored in iKommunicate, allows you construct specific URLs to make further restAPI calls to for instance return the latest depth data. Also included in this “endpoints” file is the websocket URL;  '''ws://192.168.0.33/signalk/v1/stream '''which you will need to open a Web Socket to receive Signal K delta messages.
-
-
 
 The Signal K schema supports the storage of data from multiple vessels. Assuming that there is AIS data coming in, you may have the data for many vessels stored in the iKommunicate memory. To make it easy to extract your own vessel’s data, Signal K defined an alias called “self” which can be used in URLs and Commands when you want to refer to data from your own vessel. For example a web app can specifically request data from Self, with the following URL request…
 
-
-
 [http://ikommunicate.local/signalk/va/api/vessels/self http://ikommunicate.local/signalk/va/api/vessels/self]
 
-
-
 This will probably return a long list of all the data values for your vessel and if you want to be more specific, you can just ask for the navigation data by…
-
-
 
 [http://ikommunicate.local/signalk/va/api/vessels/self/navigation http://ikommunicate.local/signalk/va/api/vessels/self/navigation] 
 
 or if you want to be even more specific and just get the value for your boat’s GPS position…
 
-
-
 [http://ikommunicate.local/signalk/va/api/vessels/self/navigation/position http://ikommunicate.local/signalk/va/api/vessels/self/navigation/position]
 
+Which will return something like this…
 
 
-which will return something like…
-
-
-
-'''// 20160223134452'''
-
-'''// http://192.168.0.33/signalk/v1/api/vessels/self/navigation/position'''
-
-'''{'''
-
-'''  "position": '''
-
-'''  {'''
-
-'''    "timestamp": "2015-09-20T18:51:7.000Z",'''
-
-'''    "latitude": 47.66245651245117,'''
-
-'''    "longitude": -122.4427719116211,'''
-
-'''    "altitude": 2.799999952316284,'''
-
-'''    "source": '''
-
-'''    {'''
-
-'''      "label": "self",'''
-
-'''      "type": 2,'''
-
-'''      "src": 2490369,'''
-
-'''      "pgn": 129029'''
-
-'''    }'''
-
-'''  }'''
-
-'''}'''
-
-
-
+// 20160223134452
+// http://192.168.0.33/signalk/v1/api/vessels/self/navigation/position
+{
+  "position": 
+  {
+    "timestamp": "2015-09-20T18:51:7.000Z",
+    "latitude": 47.66245651245117,
+    "longitude": -122.4427719116211,
+    "altitude": 2.799999952316284,
+    "source": 
+    {
+      "label": "self",
+      "type": 2,
+      "src": 2490369,
+      "pgn": 129029
+    }
+  }
+}
 
 
 By studying the Signal K spec, you will be able to see the breakdown of each branch and work out what URL you need to build to access any data object in the schema…
 
-
-
 [http://signalk.org/specification.html http://signalk.org/specification.html]
 
-
-
 In the future, iKommunicate will support the HTTP “Put” command to allow an app to send data to iKommunicate; either to store settings or to pass data back to NMEA devices.
-
 
 
 ==Signal K Delta Messages (Web Socket)==
 
 For more advanced web apps that want to display lots of live data, iKommunicate supports the real time streaming of converted data via a web socket using the Signal K Delta File format. All websockets are on port 80 (default) and so you do not need to pass any port information when opening a socket.
 
-
-
 iKommunicate is constantly receiving NMEA2000 PGNs and NMEA0183 Sentences and as each new updated NMEA message comes in and is converted into a small Delta File. iKommunicate can stream these small Delta Messages to any device that has opened a web socket.
-
-
 
 On a typical boat, with a reasonably sized NMEA network, the amount of data coming in to iKommunicate and being converted in to Delta messages is quite large and some apps may not wish to receive all of this data. To filter the Delta messages that a Signal K gateway/server sends out to an app, the app may “subscribe” to receive particular data when it changes. Subscriptions are a very useful tool and more information can be found at…
 
-
-
 [http://signalk.org/developers/subscription_protocol.html http://signalk.org/developers/subscription_protocol.html]
-
-
 
 Subscriptions are not supported in Version 1 of iKommunicate, but you do need to send a general subscription command to iKommunicate to make it start sending all Delta Messages with no filtering. 
 
 You cannot simply open a Web Socket in a browser and see the data coming in, but some browsers do have extensions to display websocket data. If you are using Chrome, install the “Simple WebSocket Client” extension and then you will be able to display the Delta file data that iKommunicate creates.
 
-
-
 Once you have the extension installed, you need to enter iKommunicate’s web socket URL which can be found in the “Endpoints” file detailed in section 4.1 or you can create it yourself if you know the IP address of your iKommunicate, for example '''ws://&lt;ip_addr&gt;/signalk/v1/stream''' 
-
-
 
 Once you have entered the URL, click the “Open” button and Chrome will open a websocket with iKommunicate. You should see the Signal K websocket “heartbeat” message appear every second or so…
 
 
-
 '''''<nowiki>{ "context": "vessels", "updates": []}</nowiki>'''''
 
-
-
-[[image:|624x311px]] 
-
-
+[[https://github.com/digitalyacht/ikommunicate/blob/master/iKommunicate_SDK_V1-0_images/image013.png]] 
 
 Now send the following subscription command to iKommunicate to start the Delta file transmission… 
 
-
-
 '''''<nowiki>{"context": "vessels.self", "subscribe": [{ "path": "*"}]}</nowiki>'''''
 
-
-
-[[image:|624x311px]]
-
-
+[[https://github.com/digitalyacht/ikommunicate/blob/master/iKommunicate_SDK_V1-0_images/image014.png]]
 
 This subscription command which is the only one that iKommunicate currently supports, tells iKommunicate to transmit all “Self” data and you should immediately see the Delta messages start to scroll down the window.
-
-
 
 The following simple HTML and Javascript webpage example, shows how to open a websocket, send the subscription command, display the Signal K JSON data and close the websocket.
 
