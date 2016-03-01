@@ -331,6 +331,7 @@ RestAPIs are simply HTTP commands to retrieve data from web servers. URLs are us
       "signalk-ws": "ws://192.168.0.33/signalk/v1/stream"
     }
   }
+}
 </nowiki>
 
 As you can see from the returned results, iKommunicate supports Version 1.0.0 of the Signal K specification and the root of the Signal K schema can be found at '''[http://192.168.0.33/signalk/v1/api/ http://192.168.0.33/signalk/v1/api/''']''' '''
