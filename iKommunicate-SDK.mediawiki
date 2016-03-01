@@ -1,40 +1,4 @@
-Welcome to the iKommunicate SDK wiki!
-
-
-
-<center>'''
-
-Table of Contents'''</center>
-
-<center>'''(Right-click and update field to refresh Table of Contents)'''</center>
-
-'''[ 1.'''    '''Introduction    4]
-
-[ 1.1.    Purpose    4]
-
-[ 1.2.    Background    4]
-
-[ 1.3.    Overview of iKommunicate    4]
-
-'''[ 2.'''    '''iKommunicate Specification    5]
-
-[ 2.1.    General Specification    5]
-
-[ 2.2.    Device Discovery Services (Bonjour/mDNS/SDDP)    6]
-
-[ 2.3.    Data Connections    7]
-
-'''[ 3.'''    '''iKommunicate Operation    7]
-
-[ 3.1.    iKommunicate Internal Web App “iKompass”    10]
-
-[ 3.2.    Hosted Apps    11]
-
-'''[ 4.'''    '''Accessing Signal K on iKommunicate    12]
-
-[ 4.1.    Signal K restAPIs    12]
-
-[ 4.2.    Signal K Delta Messages (Web Socket)    13]
+Welcome to the iKommunicate SDK wiki
 
 
 
@@ -49,7 +13,6 @@ Table of Contents'''</center>
 
 This document should provide a developer with all of the information they need to read marine data from our new iKommunicate NMEA to Signal K Gateway. Most of the focus is on the new Signal K open data format, but it also covers reading NMEA0183 data over TCP or UDP sockets.  
 
- 
 
 ==Background==
 
