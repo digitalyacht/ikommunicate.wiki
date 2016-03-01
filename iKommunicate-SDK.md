@@ -48,7 +48,7 @@ Initially for Version 1 release, iKommunicate just converts data from NMEA to Si
 
 iKommunicate passes through all data received, including duplicate data from multiple sources. Any consumer (App) or server must be able to cope with duplicate data sources.
 
-[[image:iKommunicate Bottom Angle HR.JPG|650x433px]]
+
 
 =iKommunicate Specification=
 ==General Specification==
