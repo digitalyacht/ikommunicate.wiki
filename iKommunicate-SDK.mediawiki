@@ -410,18 +410,10 @@ Included in the SDK is "[https://github.com/digitalyacht/ikommunicate/blob/maste
 
 If you open the above HTML file in Chrome with the Developer Tools turned on (Ctrl+Shft+i) you will first be prompted to enter the IP address of iKommunicate and then you should see a page like the one below. 
 
-
-
-[[image:|624x311px]]
-
-
+[[https://github.com/digitalyacht/ikommunicate/blob/master/iKommunicate_SDK_V1-0_images/image015.png]]
 
 Clicking on the link at the top of the page opens the web socket with iKommunicate and the Signal K Delta File data starts to be received. To close the websocket, just press any key, which also has the effect of pausing the data reception so you can see the last Signal K message received. You can open and close the websocket as many times as you like and the status will be shown in the Developer console.
 
-
-
 For a more complex example, that shows how to extract and display specific Signal K data, please have a look at the source code of our iKompass app, included in the SDK.
-
-
 
 Please email [mailto:support@digitalyacht.co.uk support@digitalyacht.co.uk] for more information on iKommunicate.
