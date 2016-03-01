@@ -198,7 +198,7 @@ It supports two network Discovery services; Windows SDDP and mDNS (commonly know
 
 
 
-[[iKommunicate_SDK_V1-0_images/image002.png|358x259px]]    [[image:Windows iK Network Properties.png|220x253px]]
+![Windows Discovery](iKommunicate_SDK_V1-0_images/image002.png)    [[image:Windows iK Network Properties.png|220x253px]]
 
 
 
