@@ -196,11 +196,7 @@ iKommunicate is designed to be connected to a normal wired Ethernet network (10 
 
 It supports two network Discovery services; Windows SDDP and mDNS (commonly known as Bonjour). To test this, connect the iKommunicate to the same network your PC is on and if running Windows, simply open Windows Explorer, go to your Network and you will see “iKommunicate” listed as a network device.
 
-
-
-![Windows Discovery](iKommunicate_SDK_V1-0_images/image002.png)    [[image:Windows iK Network Properties.png|220x253px]]
-
-
+[[https://github.com/digitalyacht/ikommunicate/raw/master/iKommunicate_SDK_V1-0_images/image002.png]]
 
 If you double click the “iKommunicate” Device it will open your browser and take you straight to the iKommunicate “Landing” Web Page or if you right click on iKommunicate and select “Properties” it will display the right hand image shown above with all of the iKommunicate information.
 
