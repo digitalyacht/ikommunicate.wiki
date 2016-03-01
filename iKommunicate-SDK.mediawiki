@@ -348,10 +348,7 @@ or if you want to be even more specific and just get the value for your boat’s
 
 Which will return something like this…
 
-
-// 20160223134452
-// http://192.168.0.33/signalk/v1/api/vessels/self/navigation/position
-{
+ <nowiki>
   "position": 
   {
     "timestamp": "2015-09-20T18:51:7.000Z",
@@ -366,8 +363,7 @@ Which will return something like this…
       "pgn": 129029
     }
   }
-}
-
+</nowiki>
 
 By studying the Signal K spec, you will be able to see the breakdown of each branch and work out what URL you need to build to access any data object in the schema…
 
@@ -407,153 +403,8 @@ Now send the following subscription command to iKommunicate to start the Delta f
 
 This subscription command which is the only one that iKommunicate currently supports, tells iKommunicate to transmit all “Self” data and you should immediately see the Delta messages start to scroll down the window.
 
-The following simple HTML and Javascript webpage example, shows how to open a websocket, send the subscription command, display the Signal K JSON data and close the websocket.
+Included in the SDK is "[https://github.com/digitalyacht/ikommunicate/blob/master/SDK-Consumer-Example-V1.html SDK-Consumer-Example-V1.html]" a simple HTML and Javascript webpage example, that shows how to open a websocket, send the subscription command, display the Signal K JSON data and close the websocket.
 
-
-
-&lt;!DOCTYPE html&gt;
-
-&lt;html&gt;
-
-&lt;head&gt;
-
-'''  '''&lt;meta charset='''"utf-8"'''&gt;
-
-'''  '''&lt;meta http-equiv='''"X-UA-Compatible"''' content='''"IE=edge"'''&gt;
-
-
-
-'''  '''&lt;title&gt;'''Signal K Sample Consumer'''&lt;/title&gt;
-
-
-
-
-
-&lt;script type='''"text/javascript"'''&gt;
-
-
-
-// First ask user what IP Address iKommunicate is
-
-'''var''' ipaddr '''=''' prompt'''('''"Please enter iKommunicate IP Address"''',''' "i.e. 192.168.1.20"''');'''
-
-// Ideally you would get the IP address automatically using Bonjour/mDNS
-
-
-
-
-
-'''function''' WebSocketTest'''()'''
-
-'''{'''
-
-    // Construct the Websocket URL by adding IP Address to Signal K path
-
-    '''var''' signalKWebSocket '''=''' '''new''' WebSocket'''('''"ws://" '''+''' ipaddr '''+''' "/signalk/v1/stream"''');'''
-
-
-
-    // Open WebSocket Callback
-
-    <nowiki>signalKWebSocket.on</nowiki>open '''=''' '''function()''' 
-
-    '''{'''
-
-        <nowiki>console.lo</nowiki>g'''('''"WebSocket Open"''');'''
-
-        // Web Socket is connected, send command to get data send()
-
-        '''var''' subscriptionObject '''=''' '''{'''
-
-        "context"''':''' "<nowiki>vessels.se</nowiki>lf"''','''
-
-        "subscribe"''':''' '''<nowiki>[{</nowiki>'''
-
-        "path"''':''' "*"
-
-        '''}]'''
-
-        '''};'''
-
-        '''var''' subscriptionMessage '''=''' <nowiki>JSON.st</nowiki>ringify'''('''subscriptionObject''');'''
-
-        <nowiki>console.lo</nowiki>g'''('''"Sending subscription:" '''+''' subscriptionMessage''')'''
-
-        <nowiki>signalKWebSocket.se</nowiki>nd'''('''subscriptionMessage''');'''
-
-    '''}'''
-
-
-
-    // Any Key Press Callback
-
-    <nowiki>document.on</nowiki>keypress '''=''' '''function()'''
-
-    '''{'''
-
-        <nowiki>signalKWebSocket.cl</nowiki>ose'''()'''
-
-    '''}'''
-
-    
-
-    // Close WebSocket Callback
-
-    <nowiki>signalKWebSocket.on</nowiki>close '''=''' '''function()''' 
-
-    '''{'''
-
-        // Web Socket is Closed
-
-        <nowiki>console.lo</nowiki>g'''('''"WebSocket Closed"''');'''
-
-    '''}'''
-
-    // Signal K Message Received Callback
-
-    '''var''' dataDiv '''=''' <nowiki>document.ge</nowiki>tElementById'''(''''data'''');'''
-
-    <nowiki>signalKWebSocket.on</nowiki>message '''=''' '''function('''event''')''' '''{'''
-
-    <nowiki>dataDiv.in</nowiki>nerHTML '''=''' <nowiki>JSON.st</nowiki>ringify'''('''<nowiki>JSON.pa</nowiki>rse'''('''<nowiki>event.da</nowiki>ta'''),''' null''',''' 2''');'''
-
-    '''}'''
-
-        
-
-'''}'''
-
-
-
-&lt;/script&gt;
-
-
-
-&lt;/head&gt;
-
-
-
-&lt;body&gt;
-
-'''    '''&lt;div id='''"top"'''/&gt;
-
-'''    '''&lt;a href='''"javascript:WebSocketTest()"'''&gt;'''Click to Open Web Socket and stream Signal K Deltas '''&lt;/a&gt;
-
-'''    '''&lt;p&gt;'''Press any key to close Web Socket'''&lt;/p&gt;
-
-'''    '''&lt;/div&gt;
-
-'''    '''''' '''&lt;div id='''"data"'''/&gt;
-
-'''    '''&lt;/div&gt;
-
-'''    '''
-
-&lt;/body&gt;
-
-
-
-&lt;/html&gt;
 
 
 
