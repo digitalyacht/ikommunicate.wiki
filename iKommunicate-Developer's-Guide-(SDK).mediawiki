@@ -336,19 +336,20 @@ Knowing the root or “endpoint” of where the Signal K data is stored in iKomm
 
 The Signal K schema supports the storage of data from multiple vessels. Assuming that there is AIS data coming in, you may have the data for many vessels stored in the iKommunicate memory. To make it easy to extract your own vessel’s data, Signal K defined an alias called “self” which can be used in URLs and Commands when you want to refer to data from your own vessel. For example a web app can specifically request data from Self, with the following URL request…
 
-[http://ikommunicate.local/signalk/va/api/vessels/self http://ikommunicate.local/signalk/va/api/vessels/self]
+[http://ikommunicate.local/signalk/v1/api/vessels/self http://ikommunicate.local/signalk/v1/api/vessels/self]
 
 This will probably return a long list of all the data values for your vessel and if you want to be more specific, you can just ask for the navigation data by…
 
-[http://ikommunicate.local/signalk/va/api/vessels/self/navigation http://ikommunicate.local/signalk/va/api/vessels/self/navigation] 
+[http://ikommunicate.local/signalk/v1/api/vessels/self/navigation http://ikommunicate.local/signalk/v1/api/vessels/self/navigation] 
 
 or if you want to be even more specific and just get the value for your boat’s GPS position…
 
-[http://ikommunicate.local/signalk/va/api/vessels/self/navigation/position http://ikommunicate.local/signalk/va/api/vessels/self/navigation/position]
+[http://ikommunicate.local/signalk/v1/api/vessels/self/navigation/position http://ikommunicate.local/signalk/v1/api/vessels/self/navigation/position]
 
 Which will return something like this…
 
  <nowiki>
+ {  
   "position": 
   {
     "timestamp": "2015-09-20T18:51:7.000Z",
@@ -361,8 +362,9 @@ Which will return something like this…
       "type": 2,
       "src": 2490369,
       "pgn": 129029
-    }
-  }
+     }
+   }
+ }
 </nowiki>
 
 By studying the Signal K spec, you will be able to see the breakdown of each branch and work out what URL you need to build to access any data object in the schema…
