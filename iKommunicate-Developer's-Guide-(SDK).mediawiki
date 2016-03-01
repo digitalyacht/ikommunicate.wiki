@@ -218,7 +218,7 @@ Using Bonjour/mDNS to discover and automatically connect to iKommunicate provide
 Once you know the IP address of iKommunicate, you have the option of creating the following data connections;
 
 
-# Making HTTP restAPI calls to the Signal K schema
+# Making HTTP REST API calls to the Signal K schema
 # Establish a Web Socket to receive Signal K Delta Messages
 # Http connection on [http://ikommunicate.local/ http://ikommunicate.local] (Port 80) for accessing the iKommunicate “landing” web page where you can get links to hosted web apps or login to the Admin Web Interface to configure the various iKommunicate settings.
 # Telnet connection to '''''<nowiki>ikommunicate.lo</nowiki>cal '''''on (Port 23) for diagnostic purposes 
@@ -311,14 +311,15 @@ Now when you go to the main iKommunicate landing page and click the “Hosted Ap
 
 =Accessing Signal K on iKommunicate=
 
-iKommunicate provides two methods of accessing Signal K data; HTTP restAPI and websocket Delta Messages. Both services are on Port 80 the default for http traffic. 
+iKommunicate provides two methods of accessing Signal K data; HTTP REST API and websocket Delta Messages. Both services are on Port 80 the default for http traffic. 
 
 
-==Signal K restAPIs==
+==Signal K REST APIs==
 
-RestAPIs are simply HTTP commands to retrieve data from web servers. URLs are used to access specific Signal K data within the schema. Imagine the Signal K schema as a tree with branches containing different groups of data. Once you know the IP address of iKommunicate via the discovery services, you can find out what versions of Signal K iKommunicate supports and the URL “endpoints” for accessing the Signal K data by making an http request to [http://ikommunicate.local/signalk http://ikommunicate.local/signalk] to which iKommunicate will respond with…
+REST APIs are simply HTTP commands to retrieve data from web servers. URLs are used to access specific Signal K data within the schema. Imagine the Signal K schema as a tree with branches containing different groups of data. Once you know the IP address of iKommunicate via the discovery services, you can find out what versions of Signal K iKommunicate supports and the URL “endpoints” for accessing the Signal K data by making an http request to [http://ikommunicate.local/signalk http://ikommunicate.local/signalk] to which iKommunicate will respond with…
 
  <nowiki>
+ { 
   "endpoints": 
   {
     "v1": 
@@ -328,11 +329,12 @@ RestAPIs are simply HTTP commands to retrieve data from web servers. URLs are us
       "signalk-ws": "ws://192.168.0.33/signalk/v1/stream"
     }
   }
+ }
 </nowiki>
 
 As you can see from the returned results, iKommunicate supports Version 1.0.0 of the Signal K specification and the root of the Signal K schema can be found at '''[http://192.168.0.33/signalk/v1/api/ http://192.168.0.33/signalk/v1/api/''']''' '''
 
-Knowing the root or “endpoint” of where the Signal K data is stored in iKommunicate, allows you construct specific URLs to make further restAPI calls to for instance return the latest depth data. Also included in this “endpoints” file is the websocket URL;  '''ws://192.168.0.33/signalk/v1/stream '''which you will need to open a Web Socket to receive Signal K delta messages.
+Knowing the root or “endpoint” of where the Signal K data is stored in iKommunicate, allows you construct specific URLs to make further REST API calls to for instance return the latest depth data. Also included in this “endpoints” file is the websocket URL;  '''ws://192.168.0.33/signalk/v1/stream '''which you will need to open a Web Socket to receive Signal K delta messages.
 
 The Signal K schema supports the storage of data from multiple vessels. Assuming that there is AIS data coming in, you may have the data for many vessels stored in the iKommunicate memory. To make it easy to extract your own vessel’s data, Signal K defined an alias called “self” which can be used in URLs and Commands when you want to refer to data from your own vessel. For example a web app can specifically request data from Self, with the following URL request…
 
