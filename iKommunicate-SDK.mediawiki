@@ -198,7 +198,7 @@ It supports two network Discovery services; Windows SDDP and mDNS (commonly know
 
 
 
-[[image:Windows iK Network Discovery.png|358x259px]]    [[image:Windows iK Network Properties.png|220x253px]]
+[[image:/iKommunicate_SDK_V1-0_images/image002.png|358x259px]]    [[image:Windows iK Network Properties.png|220x253px]]
 
 
 
@@ -708,4 +708,3 @@ For a more complex example, that shows how to extract and display specific Signa
 
 
 Please email [mailto:support@digitalyacht.co.uk support@digitalyacht.co.uk] for more information on iKommunicate.
-
