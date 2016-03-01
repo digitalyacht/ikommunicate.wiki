@@ -48,7 +48,7 @@ Initially for Version 1 release, iKommunicate just converts data from NMEA to Si
 
 iKommunicate passes through all data received, including duplicate data from multiple sources. Any consumer (App) or server must be able to cope with duplicate data sources.
 
-
+[[https://github.com/digitalyacht/ikommunicate/blob/master/iKommunicate_SDK_V1-0_images/image001.jpg]]
 
 =iKommunicate Specification=
 ==General Specification==
@@ -200,11 +200,11 @@ It supports two network Discovery services; Windows SDDP and mDNS (commonly know
 
 If you double click the “iKommunicate” Device it will open your browser and take you straight to the iKommunicate “Landing” Web Page or if you right click on iKommunicate and select “Properties” it will display the right hand image shown above with all of the iKommunicate information.
 
+[[https://github.com/digitalyacht/ikommunicate/blob/master/iKommunicate_SDK_V1-0_images/image003.png]]
+
 If you are using LINUX, open a terminal and use the Avahi tool to browse for network devices. The command is '''''avahi-browse –a''''' or if you want to see all of the information '''''avahi-browse –a –r''''' to resolve all of the discovered data.
 
-
-
-<center>[[image:iK Avahi-Browse.png|407x186px]]</center>
+<center>[[https://github.com/digitalyacht/ikommunicate/blob/master/iKommunicate_SDK_V1-0_images/image004.png]]</center>
 
 
 
