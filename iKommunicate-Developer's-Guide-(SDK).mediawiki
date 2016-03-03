@@ -332,7 +332,9 @@ REST APIs are simply HTTP commands to retrieve data from web servers. URLs are u
  }
 </nowiki>
 
-As you can see from the returned results, iKommunicate supports Version 1.0.0 of the Signal K specification and the root of the Signal K schema can be found at '''[http://192.168.0.33/signalk/v1/api/ http://192.168.0.33/signalk/v1/api/''']''' '''
+As you can see from the returned results, iKommunicate supports Version 1.0.0 of the Signal K specification and the root of the Signal K schema can be found on the iKommunicate at...
+
+ '''[http://192.168.0.33/signalk/v1/api/ http://192.168.0.33/signalk/v1/api/''']''' '''
 
 Knowing the root or “endpoint” of where the Signal K data is stored in iKommunicate, allows you construct specific URLs to make further REST API calls to for instance return the latest depth data. Also included in this “endpoints” file is the websocket URL;  '''ws://192.168.0.33/signalk/v1/stream '''which you will need to open a Web Socket to receive Signal K delta messages.
 
@@ -375,13 +377,13 @@ By studying the Signal K spec, you will be able to see the breakdown of each bra
 
 In the future, iKommunicate will support the HTTP “Put” command to allow an app to send data to iKommunicate; either to store settings or to pass data back to NMEA devices.
 
-Included in this GitHub repository is "[https://github.com/digitalyacht/ikommunicate/blob/master/SDK-Depth-REST-Example-V1.html SDK-Depth-REST-Example-V1.html]" a simple HTML and Javascript webpage example, that shows how to open use the Http REST API to poll the Depth data every second, extract it from the returned JSON Object and display it on a simple Javascript Gauge. 
-
-The app can be used with iKommunicate by typing in the IP address of your iKommunicate unit when requested or you can type in "demo.signalk.org" and use the demo data on the Signal K website. You will also need the "depthLibrary" folder in whichever folder you run the app from.
+Included in this GitHub repository is "[https://github.com/digitalyacht/ikommunicate/blob/master/SDK-Depth-REST-Example-V1.html SDK-Depth-REST-Example-V1.html]" a simple HTML and Javascript webpage example, that shows how to use the Http REST API to poll the Depth data every second, extract it from the returned JSON Object and display it on a simple Javascript Gauge. 
 
 [[https://github.com/digitalyacht/ikommunicate/blob/master/iKommunicate_SDK_V1-0_images/image012a.png]]
 
 Using this Depth Gauge as an example and by studying the Signal K specification, it is really easy to modify this webpage to display any numerical Signal K data.
+
+The app can be used with iKommunicate by typing in the IP address of your iKommunicate unit when requested or you can type in "demo.signalk.org" and use the demo data on the Signal K website. You will also need the "depthLibrary" folder in whichever folder you run the app from.
 
  
 ==Signal K Delta Messages (Web Socket)==
