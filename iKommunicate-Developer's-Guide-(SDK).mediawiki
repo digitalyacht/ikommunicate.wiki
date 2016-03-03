@@ -375,7 +375,15 @@ By studying the Signal K spec, you will be able to see the breakdown of each bra
 
 In the future, iKommunicate will support the HTTP “Put” command to allow an app to send data to iKommunicate; either to store settings or to pass data back to NMEA devices.
 
+Included in this GitHub repository is "[https://github.com/digitalyacht/ikommunicate/blob/master/SDK-Depth-REST-Example-V1.html SDK-Depth-REST-Example-V1.html]" a simple HTML and Javascript webpage example, that shows how to open use the Http REST API to poll the Depth data every second, extract it from the returned JSON Object and display it on a simple Javascript Gauge. 
 
+The app can be used with iKommunicate by typing in the IP address of your iKommunicate unit when requested or you can type in "demo.signalk.org" and use the demo data on the Signal K website. You will also need the "depthLibrary" folder in whichever folder you run the app from.
+
+[[https://github.com/digitalyacht/ikommunicate/blob/master/iKommunicate_SDK_V1-0_images/image012a.png]]
+
+Using this Depth Gauge as an example and by studying the Signal K specification, it is really easy to modify this webpage to display any numerical Signal K data.
+
+ 
 ==Signal K Delta Messages (Web Socket)==
 
 For more advanced web apps that want to display lots of live data, iKommunicate supports the real time streaming of converted data via a web socket using the Signal K Delta File format. All websockets are on port 80 (default) and so you do not need to pass any port information when opening a socket.
@@ -407,15 +415,14 @@ Now send the following subscription command to iKommunicate to start the Delta f
 
 This subscription command which is the only one that iKommunicate currently supports, tells iKommunicate to transmit all “Self” data and you should immediately see the Delta messages start to scroll down the window.
 
-Included in this GitHub repository is "[https://github.com/digitalyacht/ikommunicate/blob/master/SDK-Consumer-Example-V1.html SDK-Consumer-Example-V1.html]" a simple HTML and Javascript webpage example, that shows how to open a websocket, send the subscription command, display the Signal K JSON data and close the websocket.
-
-
-
+Included in this GitHub repository is "[https://github.com/digitalyacht/ikommunicate/blob/master/SDK-Deltas-WebSocket-Example-V1.html SDK-Deltas-WebSocket-Example-V1.html]" a simple HTML and Javascript webpage example, that shows how to open a websocket, send the subscription command, display the Signal K JSON data and close the websocket.
 
 If you open the above HTML file in Chrome with the Developer Tools turned on (Ctrl+Shft+i) you will first be prompted to enter the IP address of iKommunicate and then you should see a page like the one below. 
 
 [[https://github.com/digitalyacht/ikommunicate/blob/master/iKommunicate_SDK_V1-0_images/image015.png]]
 
 Clicking on the link at the top of the page opens the web socket with iKommunicate and the Signal K Delta File data starts to be received. To close the websocket, just press any key, which also has the effect of pausing the data reception so you can see the last Signal K message received. You can open and close the websocket as many times as you like and the status will be shown in the Developer console.
+
+The app can be used with iKommunicate by typing in the IP address of your iKommunicate unit when requested or you can type in "demo.signalk.org" and use the demo data on the Signal K website.
 
 Please email [mailto:support@digitalyacht.co.uk support@digitalyacht.co.uk] for more information on iKommunicate.
