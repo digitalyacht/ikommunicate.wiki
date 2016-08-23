@@ -385,7 +385,8 @@ Using this Depth Gauge as an example and by studying the Signal K specification,
 
 The app can be used with iKommunicate by typing in the IP address of your iKommunicate unit when requested or you can type in "demo.signalk.org" and use the demo data on the Signal K website. You will also need the "depthLibrary" folder in whichever folder you run the app from.
 
- 
+
+
 ==Signal K Delta Messages (Web Socket)==
 
 For more advanced web apps that want to display lots of live data, iKommunicate supports the real time streaming of converted data via a web socket using the Signal K Delta File format. All websockets are on port 80 (default) and so you do not need to pass any port information when opening a socket.
