@@ -396,7 +396,13 @@ On a typical boat, with a reasonably sized NMEA network, the amount of data comi
 
 [http://signalk.org/developers/subscription_protocol.html http://signalk.org/developers/subscription_protocol.html]
 
-Subscriptions are not supported in Version 1 of iKommunicate, but you do need to send a general subscription command to iKommunicate to make it start sending all Delta Messages with no filtering. 
+Subscriptions are only partially supported in Version 1 of iKommunicate and you can either receive all delta updates (including other vessels) or just the delta updates for your vessel "Self". To initiate a websocket, you must call one of the three URLs listed below. Note the third type "None" is not currently supported by iKommunicate and will return a 501 error.
+
+'''ws://&lt;ip_addr&gt;/signalk/v1/stream?subscribe=self'''
+'''ws://&lt;ip_addr&gt;/signalk/v1/stream?subscribe=all'''
+'''ws://&lt;ip_addr&gt;/signalk/v1/stream?subscribe=none''' 
+
+It should be noted that the default subscription is "Self" and so you can just send '''ws://&lt;ip_addr&gt;/signalk/v1/stream''' and this will initiate the websocket with just the delta updates for "Self".
 
 You cannot simply open a Web Socket in a browser and see the data coming in, but some browsers do have extensions to display websocket data. If you are using Chrome, install the “Simple WebSocket Client” extension and then you will be able to display the Delta file data that iKommunicate creates.
 
