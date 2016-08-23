@@ -399,31 +399,20 @@ On a typical boat, with a reasonably sized NMEA network, the amount of data comi
 Subscriptions are only partially supported in Version 1 of iKommunicate and you can either receive all delta updates (including other vessels) or just the delta updates for your vessel "Self". To initiate a websocket, you must call one of the three URLs listed below. Note the third type "None" is not currently supported by iKommunicate and will return a 501 error.
 
 '''ws://&lt;ip_addr&gt;/signalk/v1/stream?subscribe=self'''
+
 '''ws://&lt;ip_addr&gt;/signalk/v1/stream?subscribe=all'''
+
 '''ws://&lt;ip_addr&gt;/signalk/v1/stream?subscribe=none''' 
 
 It should be noted that the default subscription is "Self" and so you can just send '''ws://&lt;ip_addr&gt;/signalk/v1/stream''' and this will initiate the websocket with just the delta updates for "Self".
 
 You cannot simply open a Web Socket in a browser and see the data coming in, but some browsers do have extensions to display websocket data. If you are using Chrome, install the “Simple WebSocket Client” extension and then you will be able to display the Delta file data that iKommunicate creates.
 
-Once you have the extension installed, you need to enter iKommunicate’s web socket URL which can be found in the “Endpoints” file detailed in section 4.1 or you can create it yourself if you know the IP address of your iKommunicate, for example '''ws://&lt;ip_addr&gt;/signalk/v1/stream''' 
-
-Once you have entered the URL, click the “Open” button and Chrome will open a websocket with iKommunicate. You should see the Signal K websocket “heartbeat” message appear every second or so…
-
-
-'''''<nowiki>{ "context": "vessels", "updates": []}</nowiki>'''''
-
-[[https://github.com/digitalyacht/ikommunicate/blob/master/iKommunicate_SDK_V1-0_images/image013.png]] 
-
-Now send the following subscription command to iKommunicate to start the Delta file transmission… 
-
-'''''<nowiki>{"context": "vessels.self", "subscribe": [{ "path": "*"}]}</nowiki>'''''
+Once you have the extension installed, you need to enter one of the three iKommunicate’s web socket URLs listed above and click the “Open” button and Chrome will open a websocket with iKommunicate. You should see the delta updates start to stream in and scroll down the page.
 
 [[https://github.com/digitalyacht/ikommunicate/blob/master/iKommunicate_SDK_V1-0_images/image014.png]]
 
-This subscription command which is the only one that iKommunicate currently supports, tells iKommunicate to transmit all “Self” data and you should immediately see the Delta messages start to scroll down the window.
-
-Included in this GitHub repository is "[https://github.com/digitalyacht/ikommunicate/blob/master/SDK-Deltas-WebSocket-Example-V1.html SDK-Deltas-WebSocket-Example-V1.html]" a simple HTML and Javascript webpage example, that shows how to open a websocket, send the subscription command, display the Signal K JSON data and close the websocket.
+Included in this GitHub repository is "[https://github.com/digitalyacht/ikommunicate/blob/master/SDK-Deltas-WebSocket-Example-V1.html SDK-Deltas-WebSocket-Example-V1.html]" a simple HTML and Javascript webpage example, that shows how to open a websocket using the subscription URL command, display the Signal K JSON data and close the websocket.
 
 If you open the above HTML file in Chrome with the Developer Tools turned on (Ctrl+Shft+i) you will first be prompted to enter the IP address of iKommunicate and then you should see a page like the one below. 
 
