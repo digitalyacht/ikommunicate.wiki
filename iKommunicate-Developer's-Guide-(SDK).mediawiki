@@ -426,7 +426,7 @@ The app can be used with iKommunicate by typing in the IP address of your iKommu
 
 ==New Improved Web App Examples==
 
-We have now revisited the original Web App Examples in our SDK and created two new versions that expand on the code and provide additional functionality. To download these new examples “[https://github.com/digitalyacht/ikommunicate/blob/master/New_Web_App_Examples.zip click here]”. 
+We have now revisited the original Web App Examples in our SDK and created two new versions that expand on the code and provide additional functionality. To download these new examples [https://github.com/digitalyacht/ikommunicate/blob/master/New_Web_App_Examples.zip click here]. 
 
 The Web Socket App can now display the Raw Delta Messages or extract the changing values and display them in a list. In addition it can log the Delta messages to a text file, ideal for fault finding data conversion issues or seeing what data is available from your NMEA networks.
 
