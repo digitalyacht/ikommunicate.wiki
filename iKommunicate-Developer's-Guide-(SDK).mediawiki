@@ -423,4 +423,13 @@ Clicking on the link at the top of the page opens the web socket with iKommunica
 
 The app can be used with iKommunicate by typing in the IP address of your iKommunicate unit when requested or you can type in "demo.signalk.org" and use the demo data on the Signal K website.
 
+
+==New Improved Web App Examples==
+
+We have now revisited the original Web App Examples in our SDK and created two new versions that expand on the code and provide additional functionality. 
+
+The Web Socket App can now display the Raw Delta Messages or extract the changing values and display them in a list. In addition it can log the Delta messages to a text file, ideal for fault finding data conversion issues or seeing what data is available from your NMEA networks.
+
+The Rest API App now queries the Environment and Navigation Groups to see what data is available and allows you to select a particular data type that you are interested in i.e. Depth Below Keel and then display this as a Digital or Analogue gauge. The code is written in such a way that more groups and data types can be added by the user, making this app an ideal example for people with limited programming experience.
+
 Please email [mailto:support@digitalyacht.co.uk support@digitalyacht.co.uk] for more information on iKommunicate.
