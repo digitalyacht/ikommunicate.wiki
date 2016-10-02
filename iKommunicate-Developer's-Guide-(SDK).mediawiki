@@ -437,7 +437,7 @@ The Rest API App now queries the Environment and Navigation Groups to see what d
 
 We thought that the sunlight viewable screen, low power and low price of the Kindle makes it an ideal display for your boat, so we decided to create a simple app optimised for the Kindle Experimental Browser that would display Signal K data.
 
-[[https://github.com/digitalyacht/ikommunicate/iKommunicate_SDK_V1-0_images/Kindle_with_Hand_Small.jpg]]
+[[https://github.com/digitalyacht/ikommunicate/blob/master/iKommunicate_SDK_V1-0_images/Kindle_with_Hand_Small.jpg]]
 
 This simple but effective web app, uses RestAPI calls (every second) to get instrument data from iKommunicate or any other Signal K server. It extracts the IP address of the server from the URL of the web server it was called from, so it works best when installed on the iKommunicate SD Card (hosted folder) or on the Node or Java Signal K servers. If it cannot extract the URL it defaults to reading data from the demo.signalk.org server. In this situation the Cog icon at the bottom of the page is grey.
 
