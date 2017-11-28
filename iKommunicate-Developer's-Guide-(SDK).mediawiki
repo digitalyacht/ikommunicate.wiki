@@ -373,7 +373,7 @@ Which will return something like this…
 
 By studying the Signal K spec, you will be able to see the breakdown of each branch and work out what URL you need to build to access any data object in the schema…
 
-[http://signalk.org/specification.html http://signalk.org/specification.html]
+[http://signalk.org/specification/0.0.1-12/doc/ http://signalk.org/specification/0.0.1-12/doc/]
 
 In the future, iKommunicate will support the HTTP “Put” command to allow an app to send data to iKommunicate; either to store settings or to pass data back to NMEA devices.
 
